@@ -1,0 +1,9 @@
+chromadb
+langchain-text-splitters
+scikit-learn
+pypdf
+reportlab
+fastapi
+uvicorn
+openai
+pytest

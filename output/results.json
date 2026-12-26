@@ -1,0 +1,482 @@
+[
+  {
+    "q": "What revenue did Aster report?",
+    "source": "aster.pdf",
+    "answer": "3900",
+    "hit": true
+  },
+  {
+    "q": "How much did Aster earn after all costs?",
+    "source": "aster.pdf",
+    "answer": "8918",
+    "hit": true
+  },
+  {
+    "q": "How much does Aster owe lenders?",
+    "source": "aster.pdf",
+    "answer": "2138",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Aster?",
+    "source": "aster.pdf",
+    "answer": "6063",
+    "hit": true
+  },
+  {
+    "q": "What did Aster spend on capital assets?",
+    "source": "aster.pdf",
+    "answer": "7768",
+    "hit": true
+  },
+  {
+    "q": "What share of Aster loans went bad?",
+    "source": "aster.pdf",
+    "answer": "1075",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Aster announce?",
+    "source": "aster.pdf",
+    "answer": "217",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Aster examine?",
+    "source": "aster.pdf",
+    "answer": "7689",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Banyan report?",
+    "source": "banyan.pdf",
+    "answer": "4251",
+    "hit": true
+  },
+  {
+    "q": "How much did Banyan earn after all costs?",
+    "source": "banyan.pdf",
+    "answer": "3841",
+    "hit": true
+  },
+  {
+    "q": "How much does Banyan owe lenders?",
+    "source": "banyan.pdf",
+    "answer": "3143",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Banyan?",
+    "source": "banyan.pdf",
+    "answer": "7706",
+    "hit": true
+  },
+  {
+    "q": "What did Banyan spend on capital assets?",
+    "source": "banyan.pdf",
+    "answer": "8865",
+    "hit": true
+  },
+  {
+    "q": "What share of Banyan loans went bad?",
+    "source": "banyan.pdf",
+    "answer": "7806",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Banyan announce?",
+    "source": "banyan.pdf",
+    "answer": "6508",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Banyan examine?",
+    "source": "banyan.pdf",
+    "answer": "2469",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Cedar report?",
+    "source": "cedar.pdf",
+    "answer": "3801",
+    "hit": true
+  },
+  {
+    "q": "How much did Cedar earn after all costs?",
+    "source": "cedar.pdf",
+    "answer": "2486",
+    "hit": true
+  },
+  {
+    "q": "How much does Cedar owe lenders?",
+    "source": "cedar.pdf",
+    "answer": "8573",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Cedar?",
+    "source": "cedar.pdf",
+    "answer": "6390",
+    "hit": true
+  },
+  {
+    "q": "What did Cedar spend on capital assets?",
+    "source": "cedar.pdf",
+    "answer": "250",
+    "hit": true
+  },
+  {
+    "q": "What share of Cedar loans went bad?",
+    "source": "cedar.pdf",
+    "answer": "1051",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Cedar announce?",
+    "source": "cedar.pdf",
+    "answer": "2613",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Cedar examine?",
+    "source": "cedar.pdf",
+    "answer": "703",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Deodar report?",
+    "source": "deodar.pdf",
+    "answer": "4937",
+    "hit": true
+  },
+  {
+    "q": "How much did Deodar earn after all costs?",
+    "source": "deodar.pdf",
+    "answer": "510",
+    "hit": true
+  },
+  {
+    "q": "How much does Deodar owe lenders?",
+    "source": "deodar.pdf",
+    "answer": "4416",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Deodar?",
+    "source": "deodar.pdf",
+    "answer": "7747",
+    "hit": true
+  },
+  {
+    "q": "What did Deodar spend on capital assets?",
+    "source": "deodar.pdf",
+    "answer": "6352",
+    "hit": true
+  },
+  {
+    "q": "What share of Deodar loans went bad?",
+    "source": "deodar.pdf",
+    "answer": "6996",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Deodar announce?",
+    "source": "deodar.pdf",
+    "answer": "6473",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Deodar examine?",
+    "source": "deodar.pdf",
+    "answer": "7286",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Ebony report?",
+    "source": "ebony.pdf",
+    "answer": "2199",
+    "hit": true
+  },
+  {
+    "q": "How much did Ebony earn after all costs?",
+    "source": "ebony.pdf",
+    "answer": "5990",
+    "hit": true
+  },
+  {
+    "q": "How much does Ebony owe lenders?",
+    "source": "ebony.pdf",
+    "answer": "1598",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Ebony?",
+    "source": "ebony.pdf",
+    "answer": "589",
+    "hit": true
+  },
+  {
+    "q": "What did Ebony spend on capital assets?",
+    "source": "ebony.pdf",
+    "answer": "2229",
+    "hit": true
+  },
+  {
+    "q": "What share of Ebony loans went bad?",
+    "source": "ebony.pdf",
+    "answer": "8110",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Ebony announce?",
+    "source": "ebony.pdf",
+    "answer": "3557",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Ebony examine?",
+    "source": "ebony.pdf",
+    "answer": "4228",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Fern report?",
+    "source": "fern.pdf",
+    "answer": "7148",
+    "hit": true
+  },
+  {
+    "q": "How much did Fern earn after all costs?",
+    "source": "fern.pdf",
+    "answer": "4934",
+    "hit": true
+  },
+  {
+    "q": "How much does Fern owe lenders?",
+    "source": "fern.pdf",
+    "answer": "6902",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Fern?",
+    "source": "fern.pdf",
+    "answer": "8312",
+    "hit": true
+  },
+  {
+    "q": "What did Fern spend on capital assets?",
+    "source": "fern.pdf",
+    "answer": "6324",
+    "hit": true
+  },
+  {
+    "q": "What share of Fern loans went bad?",
+    "source": "fern.pdf",
+    "answer": "5751",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Fern announce?",
+    "source": "fern.pdf",
+    "answer": "8752",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Fern examine?",
+    "source": "fern.pdf",
+    "answer": "6679",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Gulmohar report?",
+    "source": "gulmohar.pdf",
+    "answer": "3809",
+    "hit": true
+  },
+  {
+    "q": "How much did Gulmohar earn after all costs?",
+    "source": "gulmohar.pdf",
+    "answer": "5519",
+    "hit": true
+  },
+  {
+    "q": "How much does Gulmohar owe lenders?",
+    "source": "gulmohar.pdf",
+    "answer": "471",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Gulmohar?",
+    "source": "gulmohar.pdf",
+    "answer": "4584",
+    "hit": true
+  },
+  {
+    "q": "What did Gulmohar spend on capital assets?",
+    "source": "gulmohar.pdf",
+    "answer": "2674",
+    "hit": true
+  },
+  {
+    "q": "What share of Gulmohar loans went bad?",
+    "source": "gulmohar.pdf",
+    "answer": "5349",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Gulmohar announce?",
+    "source": "gulmohar.pdf",
+    "answer": "8878",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Gulmohar examine?",
+    "source": "gulmohar.pdf",
+    "answer": "1707",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Hibiscus report?",
+    "source": "hibiscus.pdf",
+    "answer": "3461",
+    "hit": true
+  },
+  {
+    "q": "How much did Hibiscus earn after all costs?",
+    "source": "hibiscus.pdf",
+    "answer": "4377",
+    "hit": true
+  },
+  {
+    "q": "How much does Hibiscus owe lenders?",
+    "source": "hibiscus.pdf",
+    "answer": "4670",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Hibiscus?",
+    "source": "hibiscus.pdf",
+    "answer": "2040",
+    "hit": true
+  },
+  {
+    "q": "What did Hibiscus spend on capital assets?",
+    "source": "hibiscus.pdf",
+    "answer": "1041",
+    "hit": true
+  },
+  {
+    "q": "What share of Hibiscus loans went bad?",
+    "source": "hibiscus.pdf",
+    "answer": "7899",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Hibiscus announce?",
+    "source": "hibiscus.pdf",
+    "answer": "7923",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Hibiscus examine?",
+    "source": "hibiscus.pdf",
+    "answer": "1452",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Indigo report?",
+    "source": "indigo.pdf",
+    "answer": "5639",
+    "hit": true
+  },
+  {
+    "q": "How much did Indigo earn after all costs?",
+    "source": "indigo.pdf",
+    "answer": "1093",
+    "hit": true
+  },
+  {
+    "q": "How much does Indigo owe lenders?",
+    "source": "indigo.pdf",
+    "answer": "6727",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Indigo?",
+    "source": "indigo.pdf",
+    "answer": "2472",
+    "hit": true
+  },
+  {
+    "q": "What did Indigo spend on capital assets?",
+    "source": "indigo.pdf",
+    "answer": "331",
+    "hit": true
+  },
+  {
+    "q": "What share of Indigo loans went bad?",
+    "source": "indigo.pdf",
+    "answer": "4817",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Indigo announce?",
+    "source": "indigo.pdf",
+    "answer": "7000",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Indigo examine?",
+    "source": "indigo.pdf",
+    "answer": "6804",
+    "hit": false
+  },
+  {
+    "q": "What revenue did Jasmine report?",
+    "source": "jasmine.pdf",
+    "answer": "1950",
+    "hit": true
+  },
+  {
+    "q": "How much did Jasmine earn after all costs?",
+    "source": "jasmine.pdf",
+    "answer": "726",
+    "hit": true
+  },
+  {
+    "q": "How much does Jasmine owe lenders?",
+    "source": "jasmine.pdf",
+    "answer": "738",
+    "hit": true
+  },
+  {
+    "q": "How many people work at Jasmine?",
+    "source": "jasmine.pdf",
+    "answer": "6191",
+    "hit": true
+  },
+  {
+    "q": "What did Jasmine spend on capital assets?",
+    "source": "jasmine.pdf",
+    "answer": "5424",
+    "hit": true
+  },
+  {
+    "q": "What share of Jasmine loans went bad?",
+    "source": "jasmine.pdf",
+    "answer": "4574",
+    "hit": true
+  },
+  {
+    "q": "What payout per share did Jasmine announce?",
+    "source": "jasmine.pdf",
+    "answer": "8282",
+    "hit": true
+  },
+  {
+    "q": "How many suspicious activity flags did Jasmine examine?",
+    "source": "jasmine.pdf",
+    "answer": "3867",
+    "hit": false
+  }
+]

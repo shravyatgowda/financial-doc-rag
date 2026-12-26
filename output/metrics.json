@@ -1,0 +1,6 @@
+{
+  "questions": 80,
+  "hits": 70,
+  "recall_at_3": 0.875,
+  "max_retrieval_seconds": 0.0026
+}
